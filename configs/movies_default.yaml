@@ -1,0 +1,26 @@
+media_type: movie
+data_path: data/netflix_titles.csv
+random_state: 42
+features:
+  - minutes
+  - release_year
+  - maturity
+  - n_genres
+preprocessing:
+  min_duration: 40.0
+  max_duration: 240.0
+  reference_year: 2021
+  strict_comma_count: true
+  default_missing_country_count: 1
+clustering:
+  n_clusters: 5
+  unscaled_n_clusters: 5
+  n_init: 10
+  elbow_min_k: 1
+  elbow_max_k: 10
+  linkage_method: ward
+  sample_size: 40
+  sample_cut_k: 4
+post_hoc:
+  highlight_tag: "Children & Family Movies"
+  top_n_tags: 3

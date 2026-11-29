@@ -1,0 +1,24 @@
+media_type: tv_show
+data_path: data/netflix_titles.csv
+random_state: 42
+features:
+  - seasons
+  - release_year
+  - maturity
+  - n_genres
+  - n_countries
+preprocessing:
+  strict_comma_count: true
+  default_missing_country_count: 1
+clustering:
+  n_clusters: 4
+  unscaled_n_clusters: 4
+  n_init: 10
+  elbow_min_k: 1
+  elbow_max_k: 8
+  linkage_method: ward
+  sample_size: 40
+  sample_cut_k: 4
+post_hoc:
+  highlight_tag: "Kids' TV"
+  top_n_tags: 3
